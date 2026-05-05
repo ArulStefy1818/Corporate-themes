@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corporate</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+</head>
+
+<div id="loader">
+  <img src="Stackly-logo-Blue.webp" alt="Stackly Logo" class="loader-logo">
+  <div class="spinner"></div>
+  <h2>Loading Stackly...</h2>
+  <div class="loader-bar">
+    <div class="loader-progress"></div>
+  </div>
+</div>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="Stackly-logo-Blue.webp" alt="stackly logo">
+                </a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="404.html">About</a></li>
+                <li><a href="404.html">Service</a></li>
+                <li><a href="404.html">Blog</a></li>
+                <li><a href="404.html">Contact</a></li>
+            </ul>
+            <div class="login">
+              <a href="404.html">
+                <button>Login</button>
+              </a>
+            </div>
+            <div class="menu-toggle" id="menuToggle">☰</div>
+        </nav>
+    </header>
+    <div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleSidebar()"></div>
+
+    <div class="sidebar-close" onclick="toggleSidebar()">✕</div>
+
+    <div class="sidebar" id="sidebar">
+        <ul class="sidebar-menu">
+            <li><a href="index.html"> Home</a></li>
+            <li><a href="404.html"> Services</a></li>
+            <li><a href="404.html"> About</a></li>
+            <li><a href="404.html"> Contact</a></li>
+            <li><a href="404.html"> Login</a></li>
+        </ul>
+    </div>
+
+
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Empowering Businesses Through Innovation & Technology</h1>
+    <p>Delivering smart IT solutions, digital transformation, and strategic business growth for modern enterprises worldwide.</p>
+    <div class="hero-buttons">
+      <a href="404.html" class="btn primary">Explore More</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT HERO -->
+<section class="about-hero" id="about">
+  <div class="about-hero-overlay"></div>
+  <div class="about-hero-content">
+    <h1>About Stackly</h1>
+    <p>
+      Empowering businesses with innovative digital solutions, strategic growth,
+      and future-ready technology that transforms ideas into success.
+    </p>
+  </div>
+</section>
+
+<!-- COMPANY OVERVIEW -->
+<section class="company-overview reveal">
+  <div class="container about-grid">
+    <div class="about-text">
+      <h2>Who We Are</h2>
+      <p>
+        Stackly is a forward-thinking corporate solutions company dedicated to
+        helping businesses scale through innovation, technology, and strategic
+        excellence. We specialize in IT consulting, web development, cloud
+        integration, and digital transformation.
+      </p>
+      <p>
+        Our mission is to bridge the gap between technology and business success
+        by creating customized solutions that increase efficiency, productivity,
+        and competitive advantage.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="Corporate Team">
+    </div>
+  </div>
+</section>
+
+<!-- MISSION & VISION -->
+<section class="mission-vision reveal">
+  <div class="container mission-grid">
+    <div class="mission-card">
+      <h3>Our Mission</h3>
+      <p>
+        To deliver cutting-edge digital solutions that empower businesses to
+        innovate, grow, and thrive in a rapidly evolving global market.
+      </p>
+    </div>
+
+    <div class="mission-card">
+      <h3>Our Vision</h3>
+      <p>
+        To become a global leader in business transformation by building
+        sustainable, technology-driven solutions for tomorrow’s enterprises.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CORE VALUES -->
+<section class="core-values reveal">
+  <div class="container">
+    <h2>Our Core Values</h2>
+    <div class="values-grid">
+      <div class="value-card">
+        <h3>Innovation</h3>
+        <p>Driving creativity and embracing future technologies.</p>
+      </div>
+      <div class="value-card">
+        <h3>Integrity</h3>
+        <p>Building trust through transparency and ethical practices.</p>
+      </div>
+      <div class="value-card">
+        <h3>Excellence</h3>
+        <p>Delivering outstanding quality and measurable results.</p>
+      </div>
+      <div class="value-card">
+        <h3>Collaboration</h3>
+        <p>Partnering with clients to achieve shared success.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===============================
+     STACKLY SERVICES SECTION
+     Add below Hero Section
+================================= -->
+<section class="services" id="services">
+  <div class="services-bg"></div>
+
+  <div class="container">
+    <div class="section-head reveal">
+      <h2>Our Premium Services</h2>
+      <p>
+        Innovative business solutions designed to accelerate digital transformation,
+        maximize growth, and future-proof your enterprise.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- Service 1 -->
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <i class="fas fa-laptop-code"></i>
+        </div>
+        <h3>Web Development</h3>
+        <p>
+          High-performance websites, scalable web apps, and responsive platforms
+          crafted for modern businesses.
+        </p>
+        <a href="404.html">Learn More</a>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <i class="fas fa-cloud"></i>
+        </div>
+        <h3>Cloud Integration</h3>
+        <p>
+          Secure cloud migration, infrastructure optimization, and enterprise-ready
+          cloud transformation strategies.
+        </p>
+        <a href="404.html">Learn More</a>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <h3>Cyber Security</h3>
+        <p>
+          Advanced digital protection, risk management, and proactive security
+          solutions for your organization.
+        </p>
+        <a href="404.html">Learn More</a>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <i class="fas fa-chart-line"></i>
+        </div>
+        <h3>Business Consulting</h3>
+        <p>
+          Strategic planning, digital growth consulting, and operational excellence
+          for sustainable success.
+        </p>
+        <a href="404.html">Learn More</a>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <i class="fas fa-robot"></i>
+        </div>
+        <h3>AI Automation</h3>
+        <p>
+          Intelligent automation tools and AI-driven systems to boost productivity
+          and innovation.
+        </p>
+        <a href="404.html">Learn More</a>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <i class="fas fa-database"></i>
+        </div>
+        <h3>Data Solutions</h3>
+        <p>
+          Powerful analytics, data architecture, and enterprise intelligence
+          solutions for better decisions.
+        </p>
+        <a href="404.html">Learn More</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- WHAT OUR CLIENTS SAY -->
+<section class="testimonials reveal">
+  <div class="container">
+    <div class="section-header">
+      <h2>What Our Clients Say</h2>
+      <p>
+        Trusted by growing businesses and enterprises worldwide for innovation,
+        reliability, and measurable success.
+      </p>
+    </div>
+
+    <div class="testimonial-grid">
+
+      <!-- Client 1 -->
+      <div class="testimonial-card">
+        <div class="quote-icon">
+          <i class="fas fa-quote-left"></i>
+        </div>
+        <p>
+          Stackly transformed our digital infrastructure with exceptional
+          professionalism. Their solutions improved our efficiency and accelerated growth.
+        </p>
+        <div class="client-info">
+          <h3>Michael Johnson</h3>
+          <span>CEO, NexaCore Solutions</span>
+        </div>
+      </div>
+
+      <!-- Client 2 -->
+      <div class="testimonial-card">
+        <div class="quote-icon">
+          <i class="fas fa-quote-left"></i>
+        </div>
+        <p>
+          Their web development and cloud integration services exceeded expectations.
+          Stackly became a true technology partner for our business.
+        </p>
+        <div class="client-info">
+          <h3>Sarah Williams</h3>
+          <span>Director, VisionEdge Ltd</span>
+        </div>
+      </div>
+
+      <!-- Client 3 -->
+      <div class="testimonial-card">
+        <div class="quote-icon">
+          <i class="fas fa-quote-left"></i>
+        </div>
+        <p>
+          From strategy to execution, Stackly delivered innovative solutions
+          that gave us a competitive edge in our industry.
+        </p>
+        <div class="client-info">
+          <h3>David Lee</h3>
+          <span>Founder, ElevateX</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="team-cta reveal" id="contact">
+  <div class="container">
+    <h2>Building the Future Together</h2>
+    <p>
+      Our experienced team of strategists, developers, and innovators work
+      together to create powerful solutions for businesses worldwide.
+    </p>
+    <a href="404.html" class="btn primary">Work With Us</a>
+  </div>
+</section>
+
+<footer class="footer reveal-footer">
+  <div class="footer-container">
+
+    <div class="footer-section">
+      <h2 class="footer-logo"><img src="Stackly-logo-Blue.webp"></h2>
+      <p>
+        Empowering businesses through innovative IT solutions, digital transformation,
+        and future-ready corporate strategies.
+      </p>
+    </div>
+
+    <div class="footer-social">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fab fa-twitter"></i></a>
+        <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+        <a href="404.html"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="404.html">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-section">
+      <h3>Our Services</h3>
+      <ul>
+        <li><a href="#">Enterprise IT Solutions</a></li>
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">Cloud Security</a></li>
+        <li><a href="#">Business Consulting</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-section">
+      <h3>Contact Us</h3>
+      <p>Email: support@stackly.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>Location: Chennai, India</p>
+    </div>
+
+  </div>
+
+  
+  <div class="footer-bottom">
+    <p>© 2026 Stackly | All Rights Reserved | Designed for Corporate Excellence</p>
+  </div>
+</footer>
+
+    <script src="Script.js"></script>
+
+
+</body>
+</html>
